@@ -4,7 +4,7 @@ Midterm Project for ECE 484 Embedded systems where I interfaced with the MPU6050
 # Implementing
 This library contains code to interface with the MPU6050 and additional libraries for establishing the I2C communication
 with the sensor. To use this library, add the simple6050 to your project and include "simple6050.h" in your main program. The wiring used by the code is shown in the image below:
-![Depiction of wiring](simple6050/media/wiring.PNG)
+![Depiction of wiring](https://github.com/Kelschsd/Accelerometer-Gyroscope-ECE-484/blob/main/simple6050/media/wiring.PNG)
 ## Initialization:
 simple6050_setup();
 Call from your main setup to initialize the 6050. There are no arguments for this, but if you wish to
