@@ -9,7 +9,7 @@ change default settings, edit simple6050.h.
 ## Read data:
 simple6050_read();
 Call this whenever you want to take a reading, there are no arguments for this function. The values are stored into float variables:
-'''
+```
 acc_x         - Acceleration values in g's in x direction
 acc_y         - Acceleration values in g's in y direction
 acc_z         - Acceleration values in g's in z direction
@@ -19,7 +19,7 @@ gyro_z        - Acceleration values in g's on z axis
 gyroAngleX    - Current angle of x axis, same as roll
 gyroAngleY    - Current angle of y axis, same as pitch
 gyroAnglez    - Same as yaw, cannot be accurately measured without additional hardware and will experience drift.
-'''
+```
 
 # Design Process
 After obtaining the MPU6050 Sensor on a breakout board and soldering on the standoffs, I wanted to ensure I understood how it worked. I did some research online and found plenty of examples interfacing with it using the Arduino IDE. I found an example by Dejan from howtomechatronics.com that provided a lot of detail about the sensor. [Mechatronics mpu6050 Tutorial](https://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial/)
