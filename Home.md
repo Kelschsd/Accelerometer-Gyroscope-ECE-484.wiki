@@ -1,4 +1,6 @@
-Welcome to the Accelerometer-Gyroscope-ECE-484 wiki!
+# Simple6050
+Midterm Project for ECE 484 Embedded systems where I interfaced with the MPU6050 accelerometer and gyroscope sensor. This sensor is a low cost option for measuring orientation and acceleration in three dimensions. The goal of this project was to create a library to allow a user to implement this sensor is a project very easily and with as few function calls and initialization steps as possible. The goal of the library was to setup default values for the sensor's configurations, but also to clearly explain other options if the user wants to change them. This project was also required to be written in C, and be compiled using AVR with the intended microprocessor being an Atmega328p, more than likely on an Arduino Uno.
+
 # Implementing
 This library contains code to interface with the MPU6050 and additional libraries for establishing the I2C communication
 with the sensor. To use this library, add the simple6050 to your project and include "simple6050.h" in your main program.
@@ -24,7 +26,7 @@ gyroAnglez    - Same as yaw, cannot be accurately measured without additional ha
 
 # Design Process
 After obtaining the MPU6050 Sensor on a breakout board and soldering on the standoffs, I wanted to ensure I understood how it worked. I did some research online and found plenty of examples interfacing with it using the Arduino IDE. I found an example by Dejan from howtomechatronics.com that provided a lot of detail about the sensor. [Mechatronics mpu6050 Tutorial](https://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial/)
-I also looked Adafruit library for the sensor [Adafruit Github Library](https://github.com/adafruit/Adafruit_MPU6050) and used it to write a simple program that uses the Arduino IDE serial plotter to plot the readings for the 6 main values called plotter.ino. This code and the needed libraries are in the cpp folder.
+I also looked Adafruit library for the sensor [Adafruit Github Library](https://github.com/adafruit/Adafruit_MPU6050). From these resources I wrote a library that can be used to easily initialize the sensor with just one function call. This file is called simple6050.ino and contains code lines that can be commented out to adjust the default settings, such as sensitivity and the low pass filter cutoff range as desired by the user. This code and the needed libraries are in the cpp folder.
 
 # Problems
 Currently, cannot verify readings are correctly transmitted over I2C bus. Need to remove extraneous libraries from other attempts. 
