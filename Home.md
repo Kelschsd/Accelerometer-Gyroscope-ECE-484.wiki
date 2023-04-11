@@ -9,6 +9,7 @@ change default settings, edit simple6050.h.
 ## Read data:
 simple6050_read();
 Call this whenever you want to take a reading, there are no arguments for this function. The values are stored into float variables:
+
 ```
 acc_x         - Acceleration values in g's in x direction
 acc_y         - Acceleration values in g's in y direction
