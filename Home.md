@@ -31,7 +31,7 @@ To compile and upload the code, a compile script called "My_compiler" is include
 ## Testing in C++
 After obtaining the MPU6050 Sensor on a breakout board and soldering on the standoffs, I wanted to ensure I understood how it worked. I did some research online and found plenty of examples interfacing with it using the Arduino IDE. I found an example by Dejan from [howtomechatronics.com](https://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial/) that provided a lot of detail about the sensor.
 I also looked at the [Adafruit library](https://github.com/adafruit/Adafruit_MPU6050) for the sensor. From these resources I wrote a library that can be used to easily initialize the sensor with just one function call. This file is called simple6050.h and contains code lines that can be commented out to adjust the default settings, such as sensitivity and the low pass filter cutoff range as desired by the user. I then wrote a test code to plot all of the main readings from the sensor, called cpp_plotter.ino. To run this example, just ensure the libs folder containing simple6050.h is in the same directory. This code and the needed library is in the cpp_plotter folder.
-A demonstration video of the plotter is linked below:
+A demonstration video of the plotter is linked in the image below. Click to view:
 [![Video Demo of the serial plotter](https://img.youtube.com/vi/h57XJEIw6J0/maxresdefault.jpg)](https://youtu.be/h57XJEIw6J0)
 
 ## Writing C Library
