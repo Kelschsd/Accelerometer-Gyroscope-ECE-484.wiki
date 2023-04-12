@@ -6,11 +6,19 @@ This library contains code to interface with the MPU6050 and additional librarie
 with the sensor. To use this library, add the simple6050 to your project and include "simple6050.h" in your main program. The wiring used by the code is shown in the image below:
 ![Depiction of wiring](https://github.com/Kelschsd/Accelerometer-Gyroscope-ECE-484/blob/main/simple6050/media/wiring.PNG)
 ## Initialization:
+
+```
 simple6050_setup();
+```
+
 Call from your main setup to initialize the 6050. There are no arguments for this, but if you wish to
 change default settings, edit "simple6050.h". 
 ## Read data:
+
+```
 simple6050_read();
+```
+
 Call this whenever you want to take a reading, there are no arguments for this function. The values are stored into float variables:
 
 ```
@@ -20,12 +28,29 @@ acc_z         - Acceleration values in g's in z direction
 gyro_x        - Acceleration values in g's on x axis
 gyro_y        - Acceleration values in g's on y axis
 gyro_z        - Acceleration values in g's on z axis
-gyroAngleX    - Current angle of x axis, same as roll
-gyroAngleY    - Current angle of y axis, same as pitch
+gyroAngleX    - Current angle of x axis
+gyroAngleY    - Current angle of y axis
 gyroAnglez    - Same as yaw, cannot be accurately measured without additional hardware and will experience drift.
+roll          - Current angle of x axis
+pitch         - Current angle of y axis
+accAngleX     - Rotational acceleration about x axis
+accAngley     - Rotational acceleration about y axis
+```
+The variables gyroAngleX and gyroAngleY are exactly the same as roll and pitch respectively. 
+
+```
+simple6050_test();
 ```
 
-To compile and upload the code, a compile script called "My_compiler" is included. To test the library a test script is also included called "my_tester.c". This runs a test method within the library that prints out all the readings over serial uart, and demonstrates how little setup is needed to initialize the sensor with default settings. All of the needed libraries are in "/libs" folder and are precompiled for the Arduino Uno R3.
+This method is built in test function to ensure data is being read from the sensor. It takes no arguments, and will print the values of the acceleration and gyroAngle variables to serial. By default this is set at a baud rate of 9600. This is implemented using the included uart in the /libs folder. If this method is not needed, it can be safely removed from the code, along with the uart library.
+
+To compile and upload the code, a compile script called "my_compiler" is included. It takes the arguments <com_port> and <file_to_compile>. An example of how to compile the test program would look like:
+
+```
+python my_compiler.py com5 my_tester.c
+```
+
+To test the library a test script is also included called "my_tester.c". This runs a test method within the library that prints out all the readings over serial uart, and demonstrates how little setup is needed to initialize the sensor with default settings. All of the needed libraries are in "/libs" folder and are precompiled for the Arduino Uno R3.
 
 # Design Process
 ## Testing in C++
