@@ -38,6 +38,8 @@ accAngley     - Rotational acceleration about y axis
 ```
 The variables gyroAngleX and gyroAngleY are exactly the same as roll and pitch respectively. 
 
+## Test Sensor
+
 ```
 simple6050_test();
 ```
