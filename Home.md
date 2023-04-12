@@ -46,6 +46,7 @@ simple6050_test();
 
 This method is built in test function to ensure data is being read from the sensor. It takes no arguments, and will print the values of the acceleration and gyroAngle variables to serial. By default this is set at a baud rate of 9600. This is implemented using the included uart in the /libs folder. If this method is not needed, it can be safely removed from the code, along with the uart library.
 
+## Compile and Upload
 To compile and upload the code, a compile script called "my_compiler" is included. It takes the arguments <com_port> and <file_to_compile>. An example of how to compile the test program would look like:
 
 ```
