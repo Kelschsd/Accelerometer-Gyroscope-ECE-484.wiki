@@ -66,4 +66,4 @@ A demonstration video of the plotter is linked in the image below. Click to view
 After ensuring I had the sensor wired correctly, I moved on to writing the library in c, such that it is able to be compiled using AVR. I found this significantly difficult, especially establishing the I2C communication. I found a library for I2C by [Denis Goriachev](https://github.com/denisgoriachev/i2c_avr). I also utilized a library for printing to serial from the Arduino for debugging purposes written by [Joerg Wunsch](https://people.ece.cornell.edu/land/courses/ece4760/Math/GCC644/DCT/uart.c). To compile and upload the program to an Arduino Uno R3, I modified a python script written by my professor Peter Jamieson. 
 
 # Problems
-Currently, cannot verify readings are correctly transmitted over I2C bus. It appears acknowledgements are being sent, but not usable data.
+I2C Communication is established, but cannot write to sensor to turn off sleep mode. This prevents the sensor from taking readings.
